@@ -2,9 +2,9 @@ export const profile = {
   name: "Diya Chauhan",
   role: "UI/UX Designer & Frontend Developer",
   experienceYears: "1.5+",
-  company: "WildMind AI",
+  company: "Kypson Solutions Pvt Ltd",
   location: "Ahmedabad, GJ, India",
-  availability: "Immediate Joiner · Open to Work",
+  availability: "UI/UX Designer at Kypson Solutions",
   email: "diyachauhan1405@gmail.com",
   socials: {
     linkedin: "https://linkedin.com/in/diya-chauhan14",
@@ -25,7 +25,6 @@ export const education = [
     points: [
       "Deepening the engineering side of the AI products I design and build",
       "Builds directly on my generative AI platform work at WildMind AI",
-      "Open to full-time roles during the programme — immediate joiner",
     ],
   },
   {
@@ -133,6 +132,16 @@ export const projects = [
 
 export const experience = [
   {
+    company: "Kypson Solutions Pvt Ltd",
+    role: "UI/UX Designer",
+    period: "Dec 2026 — Present",
+    // TODO(Diya): add what you work on, achievements and tools.
+    responsibilities: [],
+    achievements: [],
+    impact: [],
+    tech: [],
+  },
+  {
     company: "WildMind AI",
     role: "UI/UX Designer & Frontend Developer",
     period: "Aug 2025 — July 2026",
@@ -199,11 +208,11 @@ export const recruiterSummary = {
   headline: "Designer who ships the code — focused on AI products.",
   facts: [
     { label: "Role", value: "UI/UX Designer & Frontend Developer" },
-    { label: "Experience", value: "1.5+ years · 1 full-time role, 2 internships" },
+    { label: "Experience", value: "1.5+ years · Kypson Solutions, WildMind AI & 2 internships" },
     { label: "Core stack", value: "Figma · React.js · Next.js · Tailwind CSS" },
     { label: "Domain", value: "Generative AI platform, marketing & corporate sites" },
     { label: "Education", value: "B.E. Computer Engineering · PG in AI Software Engineering, IIT Kharagpur (from Oct 2026)" },
-    { label: "Availability", value: "Immediate joiner · Ahmedabad, India" },
+    { label: "Currently", value: "UI/UX Designer at Kypson Solutions · Ahmedabad, India" },
   ],
   highlights: [
     { value: "~30%", label: "UX improvement on a generative AI platform" },

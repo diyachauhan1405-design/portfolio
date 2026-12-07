@@ -134,10 +134,15 @@ export default function Hero() {
             rotate={4}
             z={z("now")}
             label="Experience and education"
-            className="paper bg-note-lilac p-6 lg:left-[2%] lg:top-[150px] lg:w-[270px]"
+            className="paper bg-note-lilac p-6 lg:left-[2%] lg:top-[120px] lg:w-[270px]"
           >
             <p className="text-sm font-medium">now &amp; before</p>
-            <ul className="mt-4 flex flex-col gap-3 text-sm">
+            <ul className="mt-4 flex flex-col gap-2 text-sm">
+              <li>
+                <span className="font-semibold">UI/UX Designer</span>
+                <br />
+                <span className="text-black/60">@ Kypson Solutions · now</span>
+              </li>
               <li>
                 <span className="font-semibold">UI/UX + Frontend</span>
                 <br />
@@ -192,7 +197,7 @@ export default function Hero() {
               {"\n  "}designsIn: <span className="text-note-yellow">&quot;Figma&quot;</span>,
               {"\n  "}shipsIn: [<span className="text-note-yellow">&quot;React&quot;</span>, <span className="text-note-yellow">&quot;Next.js&quot;</span>],
               {"\n  "}focus: <span className="text-note-yellow">&quot;AI products&quot;</span>,
-              {"\n  "}joins: <span className="text-note-mint">&quot;immediately&quot;</span>,
+              {"\n  "}worksAt: <span className="text-note-mint">&quot;Kypson Solutions&quot;</span>,
               {"\n"}
               {"}"};<span className="ml-0.5 inline-block h-4 w-2 translate-y-0.5 animate-blink bg-note-yellow" />
             </pre>
@@ -252,15 +257,15 @@ export default function Hero() {
             index={5}
             rotate={-6}
             z={z("status")}
-            label="Availability"
-            className="paper bg-note-orange p-5 lg:left-[6%] lg:top-[490px] lg:w-[230px]"
+            label="Current role"
+            className="paper bg-note-orange p-5 lg:left-[6%] lg:top-[505px] lg:w-[230px]"
           >
             <p className="flex items-center gap-2 text-sm font-semibold">
               <span className="h-2.5 w-2.5 animate-pulse-glow rounded-full bg-success" />
-              open to work
+              currently
             </p>
-            <p className="mt-2 font-display text-xl font-semibold leading-tight">Immediate joiner</p>
-            <p className="mt-1 text-sm text-black/70">Ahmedabad, India · open to UI/UX &amp; frontend roles</p>
+            <p className="mt-2 font-display text-xl font-semibold leading-tight">UI/UX Designer</p>
+            <p className="mt-1 text-sm text-black/70">@ Kypson Solutions · Ahmedabad, India</p>
           </Note>
         </div>
 

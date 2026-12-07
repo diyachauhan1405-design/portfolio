@@ -36,7 +36,7 @@ export default function Contact() {
             <span className="italic text-accent-primary">Ship</span> it.
           </h2>
           <p className="mt-6 max-w-md text-lg text-text-secondary">
-            Open to UI/UX and frontend roles — immediate joiner, based in Ahmedabad.
+            UI/UX Designer at Kypson Solutions, based in Ahmedabad.
           </p>
           <a
             href={`mailto:${profile.email}`}

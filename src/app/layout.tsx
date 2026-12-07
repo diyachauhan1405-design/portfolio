@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   title: "Diya Chauhan — UI/UX Designer & Frontend Developer",
   description:
-    "Diya Chauhan designs interfaces and builds them in code — UI/UX Designer & Frontend Developer focused on AI products. Immediate joiner, Ahmedabad.",
+    "Diya Chauhan designs interfaces and builds them in code — UI/UX Designer & Frontend Developer focused on AI products. Currently at Kypson Solutions, Ahmedabad.",
   keywords: [
     "Diya Chauhan",
     "UI/UX Designer",
